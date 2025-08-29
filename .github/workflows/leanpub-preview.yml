@@ -1,0 +1,22 @@
+# This workflow automatically triggers a Leanpub preview build when you push to main.
+
+name: Leanpub Preview
+
+on:
+  push:
+    branches:
+      - main
+  # You can also trigger this manually from the GitHub UI
+  workflow_dispatch:
+
+jobs:
+  build-preview:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Trigger Leanpub Preview
+        uses: leanpub/trigger-preview-action@v1
+        with:
+          leanpub_api_key: ${{ secrets.LEANPUB_API_KEY }}

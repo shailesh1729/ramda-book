@@ -1,0 +1,12 @@
+ This is the main manifest file for this Leanpub book.
+# It tells Leanpub which files in your repository make up your book.
+
+# Table of Contents
+# By default, Leanpub will generate a Table of Contents based on your headings.
+# If you want to create a custom one, you can reference a file here.
+
+# Main content
+# List your Markdown files in the order they should appear in the book.
+# Use the full path from the root of your repository.
+
+manuscript/introduction.md

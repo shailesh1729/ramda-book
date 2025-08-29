@@ -1,0 +1,15 @@
+
+
+
+# Leanpub
+/book/
+/previews/
+
+# Editor
+.vscode/
+
+# Build artifacts
+node_modules/
+dist/
+build/
+*.log
